@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中国殡葬文化史 - 从先秦到现代</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f8f8;
+        }
+
+        header {
+            background: linear-gradient(to right, #2c3e50, #34495e);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            background-color: #ecf0f1;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav li {
+            margin: 0 1rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #2c3e50;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #34495e;
+            color: white;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .section {
+            background: white;
+            margin: 2rem 0;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid #3498db;
+        }
+
+        .period {
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        .period:last-child {
+            border-bottom: none;
+        }
+
+        .period-title {
+            font-size: 1.5rem;
+            color: #34495e;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .period-title::before {
+            content: "";
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            background-color: #3498db;
+            margin-right: 10px;
+            border-radius: 50%;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            align-items: start;
+        }
+
+        @media (max-width: 768px) {
+            .content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .text-content {
+            line-height: 1.8;
+        }
+
+        .image-container {
+            text-align: center;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            margin-bottom: 1rem;
+        }
+
+        .video-container {
+            text-align: center;
+            margin-top: 1rem;
+        }
+
+        .video-container video {
+            max-width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .quote {
+            background-color: #f9f9f9;
+            border-left: 4px solid #3498db;
+            padding: 1rem;
+            margin: 1rem 0;
+            font-style: italic;
+        }
+
+        .timeline {
+            display: flex;
+            overflow-x: auto;
+            padding: 1rem 0;
+            margin: 2rem 0;
+        }
+
+        .timeline-item {
+            min-width: 200px;
+            text-align: center;
+            padding: 1rem;
+            margin: 0 0.5rem;
+            background-color: #ecf0f1;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>中国殡葬文化史</h1>
+        <p class="subtitle">从先秦到现代的千年演变</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#pre-qin">先秦时期</a></li>
+            <li><a href="#han-dynasty">秦汉时期</a></li>
+            <li><a href="#wei-jin">魏晋南北朝</a></li>
+            <li><a href="#tang-song">唐宋时期</a></li>
+            <li><a href="#yuan-ming-qing">元明清时期</a></li>
+            <li><a href="#modern">近现代</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="section">
+            <h2 class="section-title">引言：中国殡葬文化的千年传承</h2>
+            <p>中国殡葬文化作为中华传统文化的重要组成部分，承载着深厚的历史底蕴与人文精神。从远古时期的简单埋葬，到如今的文明祭祀，殡葬文化见证了中华民族数千年的文明发展。</p>
+            <p>“事死如事生”的理念贯穿了中国数千年殡葬史的核心，体现了对生命的敬畏和对逝者的缅怀之情。</p>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <strong>先秦</strong><br>
+                    礼制奠基
+                </div>
+                <div class="timeline-item">
+                    <strong>秦汉</strong><br>
+                    厚葬兴起
+                </div>
+                <div class="timeline-item">
+                    <strong>魏晋</strong><br>
+                    薄葬思潮
+                </div>
+                <div class="timeline-item">
+                    <strong>隋唐</strong><br>
+                    制度完善
+                </div>
+                <div class="timeline-item">
+                    <strong>宋元</strong><br>
+                    理学影响
+                </div>
+                <div class="timeline-item">
+                    <strong>明清</strong><br>
+                    礼制延续
+                </div>
+                <div class="timeline-item">
+                    <strong>现代</strong><br>
+                    文明祭祀
+                </div>
+            </div>
+        </div>
+
+        <div id="pre-qin" class="section">
+            <h2 class="section-title">先秦时期：殡葬文化的起源与奠基</h2>
+            
+            <div class="period">
+                <h3 class="period-title">旧石器时代：殡葬萌芽</h3>
+                <div class="content">
+                    <div class="text-content">
+                        <p>中国境内目前发现最早的墓葬是北京周口店山顶洞遗址的旧石器时代晚期墓葬，距今约18000年。这座遗址的上室是山顶洞人的居所，下室则是专门的墓地，三座成年男女的遗体周围撒有赤铁矿粉末，随葬着穿孔兽牙、石珠、河蚌等装饰品。</p>
+                        <p>红色的赤铁矿粉末象征着血液与生命，表达了对逝者重生的祈愿。这一时期的殡葬文化，是人类在懵懂中对生死奥秘的初步探索，反映出对自然力量的敬畏与依赖。</p>
+                        <div class="quote">
+                            "盖上世尝有不葬其亲者，其亲死，则举而委之于壑" ——《孟子・滕文公上》
+                        </div>
+                    </div>
+                    <div class="image-container">
+                        <img src="https://via.placeholder.com/400x300/8B4513/FFFFFF?text=山顶洞人遗址" alt="山顶洞人遗址">
+                        <p>模拟图：山顶洞人墓葬遗址</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="period">
+                <h3 class="period-title">新石器时代：葬制形成</h3>
+                <div class="content">
+                    <div class="text-content">
+                        <p>新石器时代形成了初步的葬制，晚期出现玉器、陶器随葬的大墓。仰韶文化盛行二次合葬，大汶口文化后期出现父系家族合葬。</p>
+                        <p>这一时期墓葬的形制更加规范，随葬品的种类和数量开始反映社会地位的差异，标志着殡葬文化逐渐制度化。</p>
+                    </div>
+                    <div class="image-container">
+                        <img src="https://via.placeholder.com/400x300/CD853F/FFFFFF?text=新石器时代墓葬" alt="新石器时代墓葬">
+                        <p>新石器时代墓葬示意图</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="period">
+                <h3 class="period-title">夏商周：等级制度确立</h3>
+                <div class="content">
+                    <div class="text-content">
+                        <p>夏商周时期，国家形成，等级制度也渗透到丧葬文化里。商代墓葬显现阶级差异，王陵规模宏大并流行殉葬制度。</p>
+                        <p>西周时期，《周礼》系统规定殡葬规格，规范了棺椁与礼器等级，形成了严格的丧葬礼制。"事死如事生"的理念开始萌芽。</p>
+                    </div>
+                    <div class="image-container">
+                        <img src="https://via.placeholder.com/400x300/DAA520/FFFFFF?text=商代王陵" alt="商代王陵">
+                        <p>商代王陵复原图</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="period">
+                <h3 class="period-title">春秋战国：礼制完善</h3>
+                <div class="content">
+                    <div class="text-content">
+                        <p>春秋战国时期殡葬礼仪开始规范化。《仪礼·士丧礼》详细记载了从"属纩以俟绝气"的确认死亡，到招魂、沐浴、饭含（死者口中放置米贝珠玉）、小敛（穿衣）、大敛（入棺）的完整流程。</p>
+                        <p>这一时期出现了夫妻异穴合葬及地面坟丘，丧葬制度日趋完善，为后世奠定了基础。</p>
+                    </div>
+                    <div class="image-container">
+                        <img src="https://via.placeholder.com/400x300/4682B4/FFFFFF?text=战国墓葬" alt="战国墓葬">
+                        <p>战国时期墓葬结构示意图</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="han-dynasty" class="section">
+            <h2 class="section-title">秦汉时期：厚葬之风与制度化</h2>
+            
+            <div class="period">
+                <h3 class="period-title">秦朝：帝陵典范</h3>
+                <div class="content">
+                    <div class="text-content">
+                        <p>秦王朝虽然历史短暂，但丧葬礼仪的基本框架延续了周朝以来的丧葬制度，推崇厚葬。秦始皇陵将"事死如事生"的丧葬礼俗发挥到了极致，规模宏大，仅随葬品兵马俑一项，就创造了世界奇迹。</p>
+                        <p>秦始皇陵的设计体现了帝制社会的等级观念和对永生的追求，开创了后世帝陵的先河。</p>
+                    </div>
+                    <div class="image-container">
+                        <img src="https://via.placeholder.com/400x300/8B4513/FFFFFF?text=秦始皇陵兵马俑" alt="秦始皇陵兵马俑">
+                        <p>秦始皇陵兵马俑</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="period">
+                <h3 class="period-title">汉代：厚葬制度化</h3>
+                <div class="content">
+                    <div class="text-content">
+                        <p>两汉时期沿用先秦时代的丧葬礼仪，讲究棺椁与礼器的制度，强调墓主人的等级、身份，法度森严，不得逾制。汉代盛行李悝"厚葬以明孝"的观念，贵族墓中充斥珍宝、食物与器皿。</p>
+                        <p>"黄肠题凑"是西汉时期最高等级的墓葬制度，使用黄心柏木，便于加工，有香味、耐腐蚀，体现了汉代丧葬的奢华与等级。</p>
+                    </div>
+                    <div class="image-container">
+                        <img src="https://via.placeholder.com/400x300/CD853F/FFFFFF?text=汉代黄肠题凑" alt="汉代黄肠题凑">
+                        <p>汉代"黄肠题凑"墓葬结构</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery">
+                <img src="https://via.placeholder.com/300x200/DAA520/FFFFFF?text=汉代玉衣" alt="汉代玉衣">
+                <img src="https://via.placeholder.com/300x200/4682B4/FFFFFF?text=汉代漆器" alt="汉代漆器">
+                <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=汉代陶俑" alt="汉代陶俑">
+                <img src="https://via.placeholder.com/300x200/CD853F/FFFFFF?text=汉代画像石" alt="汉代画像石">
+            </div>
+        </div>
+
+        <div id="wei-jin" class="section">
+            <h2 class="section-title">魏晋南北朝：薄葬思潮与多元融合</h2>
+            
+            <div class="period">
+                <h3 class="period-title">薄葬思潮兴起</h3>
+                <div class="content">
+                    <div class="text-content">
+                        <p>魏晋南北朝时期，社会动乱不安，民众生活困苦，对厚葬的反思促使薄葬观念兴起。曹操就颁布了《终令》，推行薄葬，他的陵墓里随葬品明显减少，这算是对厚葬之风的反思。</p>
+                        <p>乱世里对丧葬文化有了新思考，简化丧仪和随葬品成为趋势，体现了务实的人生态度。</p>
+                    </div>
+                    <div class="image-container">
+                        <img src="https://via.placeholder.com/400x300/696969/FFFFFF?text=魏晋墓葬" alt="魏晋墓葬">
+                        <p>魏晋时期简约墓葬</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="period">
+                <h3 class="period-title">民族融合影响</h3>
+                <div class="content">
+                    <div class="text-content">
+                        <p>这一时期民族融合频繁，少数民族的丧葬习俗对中原地区影响很大。火葬等习俗开始传播开来，少数民族的丧葬服饰、仪式等元素融入汉族丧葬文化。</p>
+                        <p>佛教和道教在这一时期对传统丧礼产生了深远影响，民间丧礼中逐渐接受了佛教关于死后世界的观念和轮回观念。</p>
+                    </div>
+                    <div class="image-container">
+                        <img src="https://via.placeholder.com/400x300/2F4F4F/FFFFFF?text=佛教元素墓葬" alt="佛教元素墓葬">
+                        <p>佛教元素融入墓葬艺术</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery">
+                <img src="https://via.placeholder.com/300x200/696969/FFFFFF?text=魏晋陶俑" alt="魏晋陶俑">
+                <img src="https://via.placeholder.com/300x200/2F4F4F/FFFFFF?text=南北朝石刻" alt="南北朝石刻">
+                <img src="https://via.placeholder.com/300x200/808080/FFFFFF?text=魂瓶" alt="魂瓶">
+                <img src="https://via.placeholder.com/300x200/A9A9A9/FFFFFF?text=镇墓兽" alt="镇墓兽">
+            </div>
+        </div>
+
+        <div id="tang-song" class="section">
+            <h2 class="section-title">唐宋时期：制度完善与文化繁荣</h2>
+            
+            <div class="period">
+                <h3 class="period-title">唐代：制度巅峰</h3>
+                <div class="content">
+                    <div class="text-content">
+                        <p>唐朝国家强盛，社会安定，物质生活丰富，人们重拾并进一步发展了商周时期的殡葬制度。据记载，唐朝的葬礼多达六十余道仪式，虽然繁琐，但却充分展现了唐朝文化的繁荣与国力的强盛。</p>
+                        <p>唐代贵族墓采用斜坡墓道与天井结构，流行壁画及三彩陶俑，墓葬艺术达到高峰。唐代墓葬制度严格，不同等级的人有不同的墓葬规格。</p>
+                    </div>
+                    <div class="image-container">
+                        <img src="https://via.placeholder.com/400x300/DAA520/FFFFFF?text=唐代帝陵" alt="唐代帝陵">
+                        <p>唐代帝陵布局示意图</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="period">
+                <h3 class="period-title">宋代：理学影响</h3>
+                <div class="content">
+                    <div class="text-content">
+                        <p>宋代受理学思想影响，丧葬文化更加注重精神层面的表达。朱熹等人制定了详细的丧礼规范，强调孝道的同时也提倡适度节俭。</p>
+                        <p>宋代墓葬中出现了更多的文字记录，反映了当时社会的文化水平和思想观念。磁州窑等民间陶瓷制品大量用于随葬，体现了平民化的趋势。</p>
+                    </div>
+                    <div class="image-container">
+                        <img src="https://via.placeholder.com/400x300/4682B4/FFFFFF?text=宋代墓志铭" alt="宋代墓志铭">
+                        <p>宋代墓志铭石刻</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery">
+                <img src="https://via.placeholder.com/300x200/DAA520/FFFFFF?text=唐三彩" alt="唐三彩">
+                <img src="https://via.placeholder.com/300x200/4682B4/FFFFFF?text=唐墓壁画" alt="唐墓壁画">
+                <img src="https://via.placeholder.com/300x200/CD853F/FFFFFF?text=宋代陶瓷" alt="宋代陶瓷">
+                <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=宋墓石刻" alt="宋墓石刻">
+            </div>
+        </div>
+
+        <div id="yuan-ming-qing" class="section">
+            <h2 class="section-title">元明清时期：礼制延续与变化</h2>
+            
+            <div class="period">
+                <h3 class="period-title">元代：多元文化</h3>
+                <div class="content">
+                    <div class="text-content">
+                        <p>元代是蒙古族建立的王朝，丧葬文化体现出多元融合的特点。蒙古族传统的"密葬"制度与汉族传统丧葬文化相结合，形成了独特的元代丧葬习俗。</p>
+                        <p>元代帝陵至今未被发现，体现了蒙古族丧葬的神秘性。民间丧葬则更多保留了汉族传统。</p>
+                    </div>
+                    <div class="image-container">
+                        <img src="https://via.placeholder.com/400x300/2F4F4F/FFFFFF?text=元代墓葬" alt="元代墓葬">
+                        <p>元代墓葬艺术</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="period">
+                <h3 class="period-title">明清：礼制完善</h3>
+                <div class="content">
+                    <div class="text-content">
+                        <p>明清两代继承并发展了前代的丧葬制度，制定了更为详细的礼制规范。明代帝陵如明十三陵体现了明代丧葬的宏伟规模。</p>
+                        <p>清代受藏传佛教影响，形成了陀罗经被等特殊丧葬习俗。清朝皇室丧葬融合了满汉文化特色，体现了多民族统一的特点。</p>
+                    </div>
+                    <div class="image-container">
+                        <img src="https://via.placeholder.com/400x300/8B4513/FFFFFF?text=明清帝陵" alt="明清帝陵">
+                        <p>明清帝陵建筑群</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery">
+                <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=明十三陵" alt="明十三陵">
+                <img src="https://via.placeholder.com/300x200/CD853F/FFFFFF?text=清代丧葬用品" alt="清代丧葬用品">
+                <img src="https://via.placeholder.com/300x200/DAA520/FFFFFF?text=明清石雕" alt="明清石雕">
+                <img src="https://via.placeholder.com/300x200/4682B4/FFFFFF?text=明清墓志" alt="明清墓志">
+            </div>
+        </div>
+
+        <div id="modern" class="section">
+            <h2 class="section-title">近现代：文明祭祀与生态安葬</h2>
+            
+            <div class="period">
+                <h3 class="period-title">民国时期：新旧交融</h3>
+                <div class="content">
+                    <div class="text-content">
+                        <p>民国时期，西方文化传入，传统的丧葬文化开始受到冲击。新文化运动提倡科学理性，对传统的厚葬观念提出了质疑。</p>
+                        <p>但传统丧葬习俗仍然在民间广泛存在，形成了新旧交融的特殊时期特点。</p>
+                    </div>
+                    <div class="image-container">
+                        <img src="https://via.placeholder.com/400x300/696969/FFFFFF?text=民国丧葬" alt="民国丧葬">
+                        <p>民国时期丧葬场景</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="period">
+                <h3 class="period-title">新中国：移风易俗</h3>
+                <div class="content">
+                    <div class="text-content">
+                        <p>新中国成立后，政府大力推行殡葬改革，倡导移风易俗、厚养薄葬的理念。火葬逐渐取代土葬成为主流。</p>
+                        <p>改革开放以来，国家继续推进殡葬改革，推动生态、绿色、文明的殡葬方式，如海葬、树葬、花葬等新型安葬形式逐步推广。</p>
+                    </div>
+                    <div class="image-container">
+                        <img src="https://via.placeholder.com/400x300/228B22/FFFFFF?text=现代公墓" alt="现代公墓">
+                        <p>现代生态公墓</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery">
+                <img src="https://via.placeholder.com/300x200/228B22/FFFFFF?text=现代火葬" alt="现代火葬">
+                <img src="https://via.placeholder.com/300x200/32CD32/FFFFFF?text=生态安葬" alt="生态安葬">
+                <img src="https://via.placeholder.com/300x200/00FA9A/FFFFFF?text=网上祭奠" alt="网上祭奠">
+                <img src="https://via.placeholder.com/300x200/7CFC00/FFFFFF?text=文明祭祀" alt="文明祭祀">
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">结语：传承与发展的千年文化</h2>
+            <p>中国殡葬文化历经数千年的发展演变，从最初的简单埋葬到复杂的礼仪制度，再到现代的文明祭祀，体现了中华民族对生命的态度和对逝者的敬重。</p>
+            <p>在新时代，我们要继承传统文化的精髓，摒弃封建迷信的糟粕，推动殡葬文化的创新发展，让这一古老的文化传统在现代社会焕发新的生机。</p>
+            <div class="quote">
+                "慎终追远，民德归厚矣" ——《论语·学而》
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>中国殡葬文化史展览 | 传承千年文化，弘扬传统美德</p>
+        <p>本网站仅供教育和文化传播使用</p>
+    </footer>
+
+    <script>
+        // 添加平滑滚动效果
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // 导航栏高亮效果
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('.section');
+            const navLinks = document.querySelectorAll('nav a');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= sectionTop - 60) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
